@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "6a69",
+      "title": "Cinderella",
+      "genre": "fiction",
+      "year": 2000
+    },
+    {
+      "id": "8ab3",
+      "title": "Titanic",
+      "year": 2005,
+      "genre": "romance"
+    },
+    {
+      "id": "e321",
+      "title": "Sanam teri kasam",
+      "genre": "Romance",
+      "year": 2017
+    },
+    {
+      "id": "f319",
+      "title": "Barbie",
+      "genre": "Fiction",
+      "year": 2024
+    }
+  ]
+}
